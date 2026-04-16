@@ -1,0 +1,27 @@
+serverInfo:
+  host: "http://localhost:3332"
+  imagePath: "/public"
+
+whiteList:
+  - "/public/**"
+  - "/api/v1/setToken"
+  - "/api/v1/redis/setData"
+  - "/api/v1/user/login"
+  - "/api/v1/firebase/pushTest"
+  # - '/api/v1/call/userEvent'
+
+message:
+  pass: "{{0}} 완료 되었습니다."
+  fail: "{{0}} 실패 하였습니다."
+  required: "{{0}}는 필수 입력 값입니다."
+  notFound: "{{0}}을(를) 찾을 수 없습니다."
+  compare: "{{0}}와(과) {{1}}이(가) 일치하지 않습니다."
+
+url:
+  ipcc:
+    MTM: "http://10.13.8.69"
+  ezl:
+    api: "https://testapi.myezl.com:9300"
+    smsapi: "https://testapi.myezl.com:9400"
+  bustago:
+    api: "http://devapi.bustago.or.kr/OpenBus"
